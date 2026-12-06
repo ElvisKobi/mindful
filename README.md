@@ -3,7 +3,7 @@
 Anti-doom-scrolling web app built with React JS, Supabase, and Tailwind CSS.
 
 ## Live App
-https://mindful-ub9p.vercel.app
+https://mindful-m4us.vercel.app
 
 ## Phase 1 — Complete ✅
 - React JS + Vite + TypeScript
